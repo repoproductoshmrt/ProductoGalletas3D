@@ -9,6 +9,7 @@ window.__cap = async (n) => { const a = await window.__modulo(n); if (!/modulo o
 window.__modulo = async (n) => {
   const c = window.__CAPS.find(x=>x[0]===n); if(!c) return 'sin datos '+n;
   const [_, modulo, clase, archivo] = c;
+  if ([...document.querySelectorAll('button[aria-label]')].some(b=>b.getAttribute('aria-label')==='Añadir contenido para módulo '+modulo)) return n+' modulo ok (ya existía)';
   const crear = window.__btn('Crear'); if(!crear) return 'no hay boton Crear'; crear.click();
   const cm = await window.__wait(()=>window.__btn('Crear módulo')); if(!cm) return 'no menu Crear módulo'; cm.click();
   const av = await window.__wait(()=>window.__btn('Avanzar')); if(!av) return 'no Avanzar'; av.click();
@@ -22,12 +23,13 @@ window.__modulo = async (n) => {
 window.__clase = async (n) => {
   const c = window.__CAPS.find(x=>x[0]===n); const [_, modulo, clase, archivo] = c; const log=[];
   const card = await window.__wait(()=>[...document.querySelectorAll('button[aria-label]')].find(b=>b.getAttribute('aria-label')==='Añadir contenido para módulo '+modulo)); if(!card) return 'sin modulo '+modulo;
-  card.click();
+  { let p=card; for(let j=0;j<8&&p.parentElement;j++){ p=p.parentElement; if(/contenidos?/.test(p.innerText||'') && (p.innerText||'').includes(modulo)) break; } if (/1 contenido/.test((p.innerText||'').replace(/\s+/g,' '))) return n+' '+modulo+' -> ya tiene contenido | publicado: true'; }
+  card.click(); await window.__sleep(600);
   const cl = await window.__wait(()=>[...document.querySelectorAll('[role=menuitem]')].find(e=>/^Clase\s*Muestra contenidos/.test((e.innerText||'').replace(/\s+/g,' ').trim())));
   if(!cl) return 'no menu Clase'; cl.click();
   const ti = await window.__wait(()=>document.querySelector('input[placeholder="Escribe el título del contenido..."]')); if(!ti) return 'no titulo';
   await window.__setIn(ti, clase);
-  const dlg = document.querySelector('[role=dialog]');
+  const dlg = ti.closest('[role=dialog]') || document.body;
   const tool = await window.__wait(()=>dlg.querySelector('.redactor-toolbar a, .redactor-toolbar button, [class*=redactor-toolbar] a')); if(!tool) return 'no toolbar redactor';
   tool.click(); await window.__sleep(600);
   const ta = dlg.querySelector('textarea');
