@@ -23,7 +23,7 @@ window.__clase = async (n) => {
   const c = window.__CAPS.find(x=>x[0]===n); const [_, modulo, clase, archivo] = c; const log=[];
   const card = await window.__wait(()=>[...document.querySelectorAll('button[aria-label]')].find(b=>b.getAttribute('aria-label')==='Añadir contenido para módulo '+modulo)); if(!card) return 'sin modulo '+modulo;
   card.click();
-  const cl = await window.__wait(()=>[...document.querySelectorAll('[role=menuitem],button,div')].find(e=>/^Clase\s*Muestra contenidos/.test((e.innerText||'').replace(/\s+/g,' ').trim()) && e.children.length<6));
+  const cl = await window.__wait(()=>[...document.querySelectorAll('[role=menuitem]')].find(e=>/^Clase\s*Muestra contenidos/.test((e.innerText||'').replace(/\s+/g,' ').trim())));
   if(!cl) return 'no menu Clase'; cl.click();
   const ti = await window.__wait(()=>document.querySelector('input[placeholder="Escribe el título del contenido..."]')); if(!ti) return 'no titulo';
   await window.__setIn(ti, clase);
