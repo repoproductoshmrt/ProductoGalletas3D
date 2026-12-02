@@ -4,23 +4,29 @@ window.__sleep = ms => new Promise(r => setTimeout(r, ms));
 window.__wait = async (fn, ms=15000, step=250) => { const t0=Date.now(); while (Date.now()-t0<ms) { const v=fn(); if (v) return v; await window.__sleep(step);} return null; };
 window.__btn = (txt, root=document) => [...root.querySelectorAll('button,[role=menuitem],[role=option],div[role=button],a')].find(b => (b.innerText||b.getAttribute('aria-label')||'').replace(/\s+/g,' ').trim() === txt);
 window.__setVal = (el, v) => { const proto = el.tagName==='TEXTAREA'?HTMLTextAreaElement.prototype:HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(proto,'value').set.call(el, v); ['input','keyup','change'].forEach(t=>el.dispatchEvent(new Event(t,{bubbles:true}))); };
-window.__cap = async (n) => {
+window.__setIn = async (el, v) => { el.focus(); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set; set.call(el,''); el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'deleteContentBackward'})); await window.__sleep(200); set.call(el,v); el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:v.slice(-1)})); el.dispatchEvent(new Event('change',{bubbles:true})); el.blur(); await window.__sleep(600); };
+window.__cap = async (n) => { const a = await window.__modulo(n); if (!/modulo ok/.test(a)) return a; return a + ' || ' + await window.__clase(n); };
+window.__modulo = async (n) => {
   const c = window.__CAPS.find(x=>x[0]===n); if(!c) return 'sin datos '+n;
-  const [_, modulo, clase, archivo] = c; const log=[];
+  const [_, modulo, clase, archivo] = c;
   const crear = window.__btn('Crear'); if(!crear) return 'no hay boton Crear'; crear.click();
   const cm = await window.__wait(()=>window.__btn('Crear módulo')); if(!cm) return 'no menu Crear módulo'; cm.click();
   const av = await window.__wait(()=>window.__btn('Avanzar')); if(!av) return 'no Avanzar'; av.click();
   const nm = await window.__wait(()=>document.querySelector('input[placeholder="Escribe el nombre del módulo..."]')); if(!nm) return 'no campo nombre modulo';
-  window.__setVal(nm, modulo); await window.__sleep(500);
+  await window.__setIn(nm, modulo);
   const cr = await window.__wait(()=>{const b=window.__btn('Crear módulo', document.querySelector('[role=dialog]')||document); return b && !b.disabled ? b : null;}); if(!cr) return 'no boton crear modulo activo';
   cr.click();
   const card = await window.__wait(()=>[...document.querySelectorAll('button[aria-label]')].find(b=>b.getAttribute('aria-label')==='Añadir contenido para módulo '+modulo)); if(!card) return 'modulo no aparecio';
-  log.push('modulo ok'); await window.__sleep(800);
+  await window.__sleep(800); return n+' modulo ok';
+};
+window.__clase = async (n) => {
+  const c = window.__CAPS.find(x=>x[0]===n); const [_, modulo, clase, archivo] = c; const log=[];
+  const card = await window.__wait(()=>[...document.querySelectorAll('button[aria-label]')].find(b=>b.getAttribute('aria-label')==='Añadir contenido para módulo '+modulo)); if(!card) return 'sin modulo '+modulo;
   card.click();
   const cl = await window.__wait(()=>[...document.querySelectorAll('[role=menuitem],button,div')].find(e=>/^Clase\s*Muestra contenidos/.test((e.innerText||'').replace(/\s+/g,' ').trim()) && e.children.length<6));
   if(!cl) return 'no menu Clase'; cl.click();
   const ti = await window.__wait(()=>document.querySelector('input[placeholder="Escribe el título del contenido..."]')); if(!ti) return 'no titulo';
-  window.__setVal(ti, clase); await window.__sleep(400);
+  await window.__setIn(ti, clase);
   const dlg = document.querySelector('[role=dialog]');
   const tool = await window.__wait(()=>dlg.querySelector('.redactor-toolbar a, .redactor-toolbar button, [class*=redactor-toolbar] a')); if(!tool) return 'no toolbar redactor';
   tool.click(); await window.__sleep(600);
