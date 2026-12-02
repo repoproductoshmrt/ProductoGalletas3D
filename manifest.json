@@ -1,0 +1,232 @@
+[
+ {
+  "n": 0,
+  "modulo": "Introducción",
+  "clase": "Introducción",
+  "paginas": 14,
+  "archivo": "00 - Introducción.pdf",
+  "ruta": "Capitulos/00 - Introducción.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/00%20-%20Introducci%C3%B3n.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.21
+ },
+ {
+  "n": 1,
+  "modulo": "Cap. 01 · Caja de regalo con moño",
+  "clase": "Caja de regalo con moño",
+  "paginas": 8,
+  "archivo": "01 - Caja de regalo con moño.pdf",
+  "ruta": "Capitulos/01 - Caja de regalo con moño.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/01%20-%20Caja%20de%20regalo%20con%20mo%C3%B1o.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.37
+ },
+ {
+  "n": 2,
+  "modulo": "Cap. 02 · Maceta con tulipanes",
+  "clase": "Maceta con tulipanes",
+  "paginas": 8,
+  "archivo": "02 - Maceta con tulipanes.pdf",
+  "ruta": "Capitulos/02 - Maceta con tulipanes.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/02%20-%20Maceta%20con%20tulipanes.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.46
+ },
+ {
+  "n": 3,
+  "modulo": "Cap. 03 · Camioncito volquete",
+  "clase": "Camioncito volquete",
+  "paginas": 14,
+  "archivo": "03 - Camioncito volquete.pdf",
+  "ruta": "Capitulos/03 - Camioncito volquete.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/03%20-%20Camioncito%20volquete.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.62
+ },
+ {
+  "n": 4,
+  "modulo": "Cap. 04 · Tren de colores",
+  "clase": "Tren de colores",
+  "paginas": 13,
+  "archivo": "04 - Tren de colores.pdf",
+  "ruta": "Capitulos/04 - Tren de colores.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/04%20-%20Tren%20de%20colores.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.53
+ },
+ {
+  "n": 5,
+  "modulo": "Cap. 05 · Cochecito de bebé",
+  "clase": "Cochecito de bebé",
+  "paginas": 10,
+  "archivo": "05 - Cochecito de bebé.pdf",
+  "ruta": "Capitulos/05 - Cochecito de bebé.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/05%20-%20Cochecito%20de%20beb%C3%A9.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.43
+ },
+ {
+  "n": 6,
+  "modulo": "Cap. 06 · Jirafa",
+  "clase": "Jirafa",
+  "paginas": 9,
+  "archivo": "06 - Jirafa.pdf",
+  "ruta": "Capitulos/06 - Jirafa.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/06%20-%20Jirafa.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.36
+ },
+ {
+  "n": 7,
+  "modulo": "Cap. 07 · Tetera con tacitas",
+  "clase": "Tetera con tacitas",
+  "paginas": 8,
+  "archivo": "07 - Tetera con tacitas.pdf",
+  "ruta": "Capitulos/07 - Tetera con tacitas.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/07%20-%20Tetera%20con%20tacitas.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.4
+ },
+ {
+  "n": 8,
+  "modulo": "Cap. 08 · Osito sentado",
+  "clase": "Osito sentado",
+  "paginas": 11,
+  "archivo": "08 - Osito sentado.pdf",
+  "ruta": "Capitulos/08 - Osito sentado.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/08%20-%20Osito%20sentado.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.43
+ },
+ {
+  "n": 9,
+  "modulo": "Cap. 09 · Elefantito",
+  "clase": "Elefantito",
+  "paginas": 8,
+  "archivo": "09 - Elefantito.pdf",
+  "ruta": "Capitulos/09 - Elefantito.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/09%20-%20Elefantito.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.37
+ },
+ {
+  "n": 10,
+  "modulo": "Cap. 10 · Barco pirata",
+  "clase": "Barco pirata",
+  "paginas": 11,
+  "archivo": "10 - Barco pirata.pdf",
+  "ruta": "Capitulos/10 - Barco pirata.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/10%20-%20Barco%20pirata.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.44
+ },
+ {
+  "n": 11,
+  "modulo": "Cap. 11 · Casita de jardín con rosas",
+  "clase": "Casita de jardín con rosas",
+  "paginas": 16,
+  "archivo": "11 - Casita de jardín con rosas.pdf",
+  "ruta": "Capitulos/11 - Casita de jardín con rosas.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/11%20-%20Casita%20de%20jard%C3%ADn%20con%20rosas.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.7
+ },
+ {
+  "n": 12,
+  "modulo": "Cap. 12 · Carrito de flores",
+  "clase": "Carrito de flores",
+  "paginas": 10,
+  "archivo": "12 - Carrito de flores.pdf",
+  "ruta": "Capitulos/12 - Carrito de flores.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/12%20-%20Carrito%20de%20flores.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.59
+ },
+ {
+  "n": 13,
+  "modulo": "Cap. 13 · Joyero con tapa de corazón",
+  "clase": "Joyero con tapa de corazón",
+  "paginas": 7,
+  "archivo": "13 - Joyero con tapa de corazón.pdf",
+  "ruta": "Capitulos/13 - Joyero con tapa de corazón.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/13%20-%20Joyero%20con%20tapa%20de%20coraz%C3%B3n.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.43
+ },
+ {
+  "n": 14,
+  "modulo": "Cap. 14 · Castillo de colores",
+  "clase": "Castillo de colores",
+  "paginas": 10,
+  "archivo": "14 - Castillo de colores.pdf",
+  "ruta": "Capitulos/14 - Castillo de colores.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/14%20-%20Castillo%20de%20colores.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.45
+ },
+ {
+  "n": 15,
+  "modulo": "Cap. 15 · Casita de jengibre clásica",
+  "clase": "Casita de jengibre clásica",
+  "paginas": 12,
+  "archivo": "15 - Casita de jengibre clásica.pdf",
+  "ruta": "Capitulos/15 - Casita de jengibre clásica.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/15%20-%20Casita%20de%20jengibre%20cl%C3%A1sica.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.71
+ },
+ {
+  "n": 16,
+  "modulo": "Cap. 16 · Camioneta de Papá Noel",
+  "clase": "Camioneta de Papá Noel",
+  "paginas": 11,
+  "archivo": "16 - Camioneta de Papá Noel.pdf",
+  "ruta": "Capitulos/16 - Camioneta de Papá Noel.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/16%20-%20Camioneta%20de%20Pap%C3%A1%20Noel.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.65
+ },
+ {
+  "n": 17,
+  "modulo": "Cap. 17 · Tren navideño",
+  "clase": "Tren navideño",
+  "paginas": 13,
+  "archivo": "17 - Tren navideño.pdf",
+  "ruta": "Capitulos/17 - Tren navideño.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/17%20-%20Tren%20navide%C3%B1o.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.63
+ },
+ {
+  "n": 18,
+  "modulo": "Cap. 18 · Reno de pie",
+  "clase": "Reno de pie",
+  "paginas": 7,
+  "archivo": "18 - Reno de pie.pdf",
+  "ruta": "Capitulos/18 - Reno de pie.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/18%20-%20Reno%20de%20pie.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.4
+ },
+ {
+  "n": 19,
+  "modulo": "Cap. 19 · Árbol de Navidad en cruz",
+  "clase": "Árbol de Navidad en cruz",
+  "paginas": 8,
+  "archivo": "19 - Árbol de Navidad en cruz.pdf",
+  "ruta": "Capitulos/19 - Árbol de Navidad en cruz.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/19%20-%20%C3%81rbol%20de%20Navidad%20en%20cruz.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.41
+ },
+ {
+  "n": 20,
+  "modulo": "Cap. 20 · Cabaña con chimenea",
+  "clase": "Cabaña con chimenea",
+  "paginas": 14,
+  "archivo": "20 - Cabaña con chimenea.pdf",
+  "ruta": "Capitulos/20 - Cabaña con chimenea.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/20%20-%20Caba%C3%B1a%20con%20chimenea.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.71
+ },
+ {
+  "n": 21,
+  "modulo": "Para terminar",
+  "clase": "Para terminar",
+  "paginas": 2,
+  "archivo": "21 - Para terminar.pdf",
+  "ruta": "Capitulos/21 - Para terminar.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/21%20-%20Para%20terminar.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 0.44
+ },
+ {
+  "n": 22,
+  "modulo": "Felicitaciones",
+  "clase": "Felicitaciones",
+  "paginas": 3,
+  "archivo": "22 - Felicitaciones.pdf",
+  "ruta": "Capitulos/22 - Felicitaciones.pdf",
+  "iframe": "<iframe src=\"https://repoproductoshmrt.github.io/ProductoGalletas3D/viewer.html?file=Capitulos/22%20-%20Felicitaciones.pdf\" width=\"100%\" height=\"100%\" style=\"border:0;min-height:80vh\" allowfullscreen></iframe>",
+  "mb": 1.03
+ }
+]
